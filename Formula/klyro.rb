@@ -1,44 +1,44 @@
 class Klyro < Formula
   desc "Klyro command-line interface"
   homepage "https://klyro.security"
-  version "1.12.1"
+  version "1.12.2"
 
   on_macos do
     on_arm do
-      url "https://get.klyro.security/cli/v1.12.1/klyro_v1.12.1_darwin_arm64"
-      sha256 "26b5955bd268068e5edbe40b687bddae5506133ed874ee170bdbba929d58a1c2"
+      url "https://get.klyro.security/cli/v1.12.2/klyro_v1.12.2_darwin_arm64"
+      sha256 "d8b7f0da113f06f4bf9f726a9078f256744503da8a1546c27668c224356b6b3e"
 
       def install
-        bin.install "klyro_v1.12.1_darwin_arm64" => "klyro"
+        bin.install "klyro_v1.12.2_darwin_arm64" => "klyro"
       end
     end
 
     on_intel do
-      url "https://get.klyro.security/cli/v1.12.1/klyro_v1.12.1_darwin_amd64"
-      sha256 "e8658ee42f7c7c47d79f022f3054cb117c92aae0b038b5c275f6ad77302aac62"
+      url "https://get.klyro.security/cli/v1.12.2/klyro_v1.12.2_darwin_amd64"
+      sha256 "955d19c5ce0bf4f347a793155bbd8c3324bed4e92ed7fa517cccbf2d806c7f32"
 
       def install
-        bin.install "klyro_v1.12.1_darwin_amd64" => "klyro"
+        bin.install "klyro_v1.12.2_darwin_amd64" => "klyro"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.klyro.security/cli/v1.12.1/klyro_v1.12.1_linux_arm64"
-      sha256 "d58e66ca06ce366e441ae1153656b0114a34f4ddce3895d6b2b6eb9d04a2d7f0"
+      url "https://get.klyro.security/cli/v1.12.2/klyro_v1.12.2_linux_arm64"
+      sha256 "b27bc2c8c4c33f6af17c5296064cbd697e828a9ea81f3b099ce4c28dd7113c48"
 
       def install
-        bin.install "klyro_v1.12.1_linux_arm64" => "klyro"
+        bin.install "klyro_v1.12.2_linux_arm64" => "klyro"
       end
     end
 
     on_intel do
-      url "https://get.klyro.security/cli/v1.12.1/klyro_v1.12.1_linux_amd64"
-      sha256 "71be6c7dca79f3f26069d266c2e3961f3ca15293be2bc10d0671e806208bf3c7"
+      url "https://get.klyro.security/cli/v1.12.2/klyro_v1.12.2_linux_amd64"
+      sha256 "40e49d9f6487b6897752206457da87f03426c5a2d0d51a5147338f40461821c1"
 
       def install
-        bin.install "klyro_v1.12.1_linux_amd64" => "klyro"
+        bin.install "klyro_v1.12.2_linux_amd64" => "klyro"
       end
     end
   end
